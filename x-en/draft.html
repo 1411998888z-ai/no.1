@@ -166,14 +166,32 @@ h2{font-size:clamp(29px,4.3vw,60px);letter-spacing:.01em}
 .pts p{color:rgba(255,255,255,.88);line-height:1.9}
 @media(max-width:899px){.pts{grid-template-columns:minmax(0,1fr)}.pts li,.pts li+li{padding:28px 0;border-left:0}.pts li+li{border-top:1px solid rgba(255,255,255,.3)}}
 
-.cross{background:var(--pale)}
-.xs{margin-top:clamp(36px,5vw,72px);border-top:2px solid var(--navy)}
-.xs li{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:10px clamp(24px,5vw,80px);align-items:center;padding-block:clamp(22px,3vw,44px);border-bottom:1px solid var(--line)}
-.xs h3{display:flex;flex-wrap:wrap;align-items:center;gap:8px clamp(12px,1.6vw,24px);font-size:clamp(24px,3.4vw,50px);line-height:1.2;font-weight:900;color:var(--navy)}
-.xs h3 b{background:#fff;padding:.28em .5em;box-shadow:inset 0 -3px 0 var(--blue)}
-.xs h3 i{font:300 .8em/1 var(--en);font-style:normal;color:var(--blue)}
-.xs p{color:var(--sub);line-height:1.9}
-@media(max-width:899px){.xs li{grid-template-columns:minmax(0,1fr)}}
+.cross{--bg:var(--ink);background:var(--ink) radial-gradient(70% 60% at 78% 55%,rgba(46,68,190,.5),rgba(7,13,31,0) 70%);color:#fff;--tc:#c3ccff;--sc:rgba(255,255,255,.84);--g:rgba(255,255,255,.12)}
+.xg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(32px,6vw,96px);align-items:center;margin-top:clamp(36px,5vw,72px)}
+.xpick{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.xpick button{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:20px;min-height:clamp(110px,13vw,170px);padding:16px 18px 18px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.04);color:#fff;font:inherit;text-align:left;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
+.xpick button i{font:300 15px/1 var(--en);font-style:normal;letter-spacing:.1em;color:#9fb0ff}
+.xpick button b{font-size:clamp(22px,2.6vw,36px);font-weight:900;line-height:1.2}
+.xpick button::after{content:"";position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.5);transition:.3s}
+.xpick button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.xpick button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.xpick button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff;transform:translateY(-4px)}
+.xpick button[aria-pressed="true"] i{color:var(--blue)}
+.xpick button[aria-pressed="true"]::after{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 5px #fff}
+.xx{position:absolute;left:50%;top:50%;translate:-50% -50%;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--gold);color:var(--gold);font:300 22px/1 var(--en);pointer-events:none}
+.xout{min-height:clamp(260px,24vw,330px);display:flex;flex-direction:column;border-top:2px solid var(--gold);padding-top:clamp(18px,2vw,28px)}
+.xn{display:flex;align-items:baseline;gap:12px;font:300 13px/1 var(--en);letter-spacing:.18em;color:#c3ccff}
+.xn b{font:500 clamp(30px,3.4vw,46px)/1 var(--en);letter-spacing:0;color:var(--gold)}
+.xout h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px .4em;font-size:clamp(26px,3.4vw,50px);font-weight:900;line-height:1.25;margin-top:clamp(16px,2vw,26px)}
+.xout h3 i{font:300 .7em/1 var(--en);font-style:normal;color:var(--gold)}
+#xd{font-size:clamp(16px,1.4vw,19px);line-height:1.9;color:rgba(255,255,255,.9);margin-top:14px;max-width:30em}
+.xdots{display:flex;gap:6px;margin-top:auto;padding-top:24px}
+.xdots i{flex:1;max-width:36px;height:3px;background:rgba(255,255,255,.22);transition:background .3s}
+.xdots i.on{background:var(--gold)}
+.xout.sw h3,.xout.sw #xd{animation:xsw .55s var(--ease) both}.xout.sw #xd{animation-delay:.08s}
+@keyframes xsw{from{opacity:0;transform:translateY(14px)}}
+@media(prefers-reduced-motion:reduce){.xout.sw h3,.xout.sw #xd{animation:none}.xpick button{transition:none}}
+@media(max-width:899px){.xg{grid-template-columns:minmax(0,1fr)}.xout{min-height:290px}}
 
 /* ---------- flow ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,84px);counter-reset:s}
@@ -333,12 +351,15 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <section class="sec cross" id="cross">
 <span class="ghost" data-drift="-1" aria-hidden="true">CROSS</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>事業を組み合わせて支援します</h2><p>ひとつの事業で足りないときは、複数を組み合わせてご提案します。</p></div>
-<ul class="xs">
-<li><h3><b>営業支援</b><i aria-hidden="true">×</i><b>AI</b></h3><p>リストの整理や提案書の下書きをAIに任せて、商談に使える時間を増やします。</p></li>
-<li><h3><b>AI</b><i aria-hidden="true">×</i><b>BPO</b></h3><p>AIで効率化できる作業はAIに任せ、残る業務は代行でお引き受けします。</p></li>
-<li><h3><b>店舗</b><i aria-hidden="true">×</i><b>営業支援・AI</b></h3><p>営業やAIの仕組みを、店舗の集客と運営に活かします。</p></li>
-</ul></div></section>
+<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>事業の組み合わせは11通り</h2><p>気になる事業を2つ以上選んでみてください。組み合わせによって、できることが変わります。</p></div>
+<div class="xg">
+<div class="xpick" role="group" aria-label="組み合わせる事業を選ぶ"><button type="button" data-b="1" aria-pressed="true"><i aria-hidden="true">01</i><b>営業支援</b></button><button type="button" data-b="2" aria-pressed="true"><i aria-hidden="true">02</i><b>AI</b></button><button type="button" data-b="4" aria-pressed="false"><i aria-hidden="true">03</i><b>BPO</b></button><button type="button" data-b="8" aria-pressed="false"><i aria-hidden="true">04</i><b>店舗</b></button><span class="xx" aria-hidden="true">×</span></div>
+<div class="xout" aria-live="polite">
+<p class="xn"><span>COMBINATION</span><b id="xi">01</b><span>/ 11</span></p>
+<h3 id="xt">営業支援<i>×</i>AI</h3>
+<p id="xd">提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。</p>
+<div class="xdots" id="xdots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></div></div></section>
 
 <section class="sec" id="flow">
 <span class="ghost" data-drift="-1" aria-hidden="true">FLOW</span>
@@ -467,6 +488,23 @@ safe(function(){
  els.forEach(function(el){io.observe(el)});
 });
 
+/* 事業の組み合わせ：選んだ事業に合わせて内容を出す。触るまでは順に見せる */
+safe(function(){
+ var sec=document.getElementById('cross');if(!sec)return;
+ var N=['営業支援','AI','BPO','店舗'],C={3:'提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。',5:'見積や契約まわりの事務を代行し、営業担当が商談に集中できるようにします。',9:'営業の仕組みを使って、店舗の集客を伸ばします。',6:'AIで効率化できる作業はAIに任せ、残る業務は代行でお引き受けします。',10:'売上データの分析や問い合わせ対応にAIを使い、店舗運営の手間を減らします。',12:'経理や採用などの事務を代行し、店舗スタッフが接客に専念できるようにします。',7:'集客から受注後の事務までを、AIと代行でひと続きに回します。',11:'営業とAIの仕組みを、店舗の集客と運営の両方に活かします。',13:'店舗の集客と裏方の事務を、まとめてお引き受けします。',14:'店舗の事務をAIと代行で減らし、店舗が増えても回る体制をつくります。',15:'売上づくり、業務の効率化、店舗展開まで、会社全体をまとめて支援します。'},
+  O=[3,6,9,5,10,12,7,14,11,13,15],bs=[].slice.call(sec.querySelectorAll('.xpick button')),out=sec.querySelector('.xout'),
+  xi=document.getElementById('xi'),xt=document.getElementById('xt'),xd=document.getElementById('xd'),ds=[].slice.call(document.getElementById('xdots').children),m=3,tm=0,auto=true,seen=false;
+ function show(){var ns=[],k=O.indexOf(m);bs.forEach(function(b,i){var on=!!(m&(1<<i));b.setAttribute('aria-pressed',on?'true':'false');if(on)ns.push(N[i])});
+  xt.innerHTML=ns.length?ns.join('<i>×</i>'):'事業を選んでください';
+  xd.textContent=k>=0?C[m]:ns.length?'もうひとつ選ぶと、組み合わせの内容が出ます。':'2つ以上選ぶと、組み合わせの内容が出ます。';
+  xi.textContent=k>=0?(k<9?'0':'')+(k+1):'--';ds.forEach(function(d,i){d.classList.toggle('on',i===k)});
+  out.classList.remove('sw');void out.offsetWidth;out.classList.add('sw')}
+ function stop(){if(tm){clearInterval(tm);tm=0}}
+ function start(){stop();if(auto&&seen&&!RM)tm=setInterval(function(){m=O[(O.indexOf(m)+1)%O.length];show()},3200)}
+ bs.forEach(function(b){b.addEventListener('click',function(){auto=false;stop();m^=+b.dataset.b;show()})});
+ ds[0].classList.add('on');
+ if('IntersectionObserver' in window)new IntersectionObserver(function(en){seen=en[0].isIntersecting;if(seen)start();else stop()},{threshold:.25}).observe(sec);
+});
 </script>
 <script>{
 // 送信先のURL。空の間は送信せず、その旨を表示する。
