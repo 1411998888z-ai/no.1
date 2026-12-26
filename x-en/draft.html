@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>XEN株式会社 サイト案</title>
-<meta name="claude:search" content="XEN株式会社のコーポレートサイトのデザイン案。ロゴの羽根を光の線で立体に組み上げた最初の画面から始まり、4事業の工程、実績の枠、事業の組み合わせ、ご相談の流れ、会社概要、お問い合わせフォームが続く。紺と青を基調にした1ページ構成。">
+<meta name="claude:search" content="XEN株式会社のコーポレートサイトのデザイン案。ロゴの羽根を光の線で立体に組み上げた最初の画面から始まり、4事業の工程、実績の枠、3つの特長、ご相談の流れ、会社概要、お問い合わせフォームが続く。紺と青を基調にした1ページ構成。">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="only light">
@@ -152,39 +152,19 @@ h2{font-size:clamp(29px,4.3vw,60px);letter-spacing:.01em}
 /* ---------- marquee ---------- */
 .mq{background:var(--blue);color:#fff;overflow:hidden;padding-block:clamp(14px,2vw,26px);border-bottom:1px solid rgba(255,255,255,.2)}
 .mq div{display:flex;width:max-content;animation:mq 36s linear infinite}
-.mq span{font-weight:900;font-size:clamp(28px,5vw,72px);line-height:1.2;white-space:nowrap;padding-right:.5em}
+.mq span{font:300 clamp(24px,4.2vw,60px)/1.2 var(--en);letter-spacing:.06em;white-space:nowrap;padding-right:1.2em}
 .mq span i{font:300 .8em var(--en);font-style:normal;padding-inline:.45em;color:#9fb0ff}
 @keyframes mq{to{transform:translateX(-50%)}}
 
 /* ---------- mix ---------- */
 .mix{--bg:var(--blue);background:var(--blue);color:#fff;--tc:#c3ccff;--sc:rgba(255,255,255,.84);--g:rgba(255,255,255,.14)}
-.mix-g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:36px clamp(32px,6vw,96px);align-items:center;margin-top:clamp(36px,5vw,72px)}
-.dia{position:relative;width:100%;max-width:520px;margin-inline:auto;aspect-ratio:1}
-.dia svg{width:100%;height:100%;overflow:visible}
-.dia .ring{fill:none;stroke:rgba(255,255,255,.3);stroke-width:1}
-.dia .ring.d{stroke-dasharray:2 7;animation:spin 80s linear infinite;transform-origin:200px 200px}
-@keyframes spin{to{transform:rotate(360deg)}}
-.dia .f{fill:none;stroke:rgba(255,255,255,.3);stroke-width:1;stroke-dasharray:3 6}
-.dia .c{fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round;opacity:.75;transition:opacity .4s,stroke-width .4s}
-.dia .nd{fill:var(--blue);stroke:#fff;stroke-width:2;transition:fill .4s}
-.dia .lb{position:absolute;translate:-50% -50%;font-weight:900;font-size:clamp(14px,1.5vw,18px);line-height:1.3;text-align:center;white-space:nowrap;background:var(--blue);padding:2px 8px}
-.dia .mk{position:absolute;left:50%;top:50%;translate:-50% -50%;width:21%;--a:#fff;--b:#9fb0ff}
-.mix[data-on] .c{opacity:.22;stroke-width:1.5}
-.mix[data-on="1"] .c1,.mix[data-on="2"] .c2,.mix[data-on="3"] .c3{opacity:1;stroke-width:4;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s var(--ease) forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-.mix[data-on="1"] .n1,.mix[data-on="1"] .n2,.mix[data-on="2"] .n4,.mix[data-on="2"] .n3,.mix[data-on="3"] .n3,.mix[data-on="3"] .n2{fill:#fff}
-.combo li{position:relative;padding:clamp(18px,2.2vw,28px) 0 clamp(18px,2.2vw,28px) clamp(48px,5vw,72px);border-top:1px solid rgba(255,255,255,.3);transition:opacity .4s}
-.combo li:last-child{border-bottom:1px solid rgba(255,255,255,.3)}
-.combo li::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:100%;background:#fff;transform:scaleX(0);transform-origin:left}
-.combo i{position:absolute;left:0;top:clamp(22px,2.5vw,32px);font:300 13px/1 var(--en);font-style:normal;letter-spacing:.14em;color:#c3ccff}
-.combo h3{font-size:clamp(20px,2.1vw,28px);margin-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;gap:0 .5em}
-.combo h3 span{font:300 .8em var(--en);color:#c3ccff}
-.combo p{color:rgba(255,255,255,.86)}
-.mix[data-on] .combo li{opacity:.55}
-.mix[data-on="1"] .combo li:nth-child(1),.mix[data-on="2"] .combo li:nth-child(2),.mix[data-on="3"] .combo li:nth-child(3){opacity:1}
-.mix[data-on="1"] .combo li:nth-child(1)::before,.mix[data-on="2"] .combo li:nth-child(2)::before,.mix[data-on="3"] .combo li:nth-child(3)::before{animation:bar 4s linear forwards}
-@keyframes bar{to{transform:scaleX(1)}}
-@media(max-width:899px){.mix-g{grid-template-columns:minmax(0,1fr)}.dia{max-width:400px}}
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,5vw,72px);border-top:1px solid rgba(255,255,255,.3)}
+.pts li{padding:clamp(28px,3.4vw,52px) clamp(20px,3vw,48px) 0 0}
+.pts li+li{padding-left:clamp(20px,3vw,48px);border-left:1px solid rgba(255,255,255,.3)}
+.pts li::before{content:"";display:block;width:36px;height:2px;background:var(--gold);margin-bottom:clamp(18px,2vw,28px)}
+.pts h3{font:700 clamp(28px,3.3vw,48px)/1.3 "Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;letter-spacing:.02em;margin-bottom:clamp(14px,1.6vw,22px)}
+.pts p{color:rgba(255,255,255,.88);line-height:1.9}
+@media(max-width:899px){.pts{grid-template-columns:minmax(0,1fr)}.pts li,.pts li+li{padding:28px 0;border-left:0}.pts li+li{border-top:1px solid rgba(255,255,255,.3)}.pts h3 br{display:none}}
 
 /* ---------- flow ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,84px);counter-reset:s}
@@ -329,25 +309,17 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <li class="case"><p class="r"><i aria-hidden="true">CASE 03</i>店舗数<b>00<span>店</span> → 00<span>店</span></b></p><div class="bd"><h3>店舗開発・運営の事例</h3><dl><div><dt>業種</dt><dd>業態と出店した地域を書く欄</dd></div><div><dt>課題</dt><dd>出店や運営でつまずいていたことを書く欄</dd></div><div><dt>支援</dt><dd>企画から運営までのうち、担当した範囲を書く欄</dd></div></dl></div></li>
 </ul></div></section>
 
-<div class="mq" aria-hidden="true"><div><span>営業支援<i>×</i>AI<i>×</i>業務代行<i>×</i>店舗<i>×</i></span><span>営業支援<i>×</i>AI<i>×</i>業務代行<i>×</i>店舗<i>×</i></span><span>営業支援<i>×</i>AI<i>×</i>業務代行<i>×</i>店舗<i>×</i></span><span>営業支援<i>×</i>AI<i>×</i>業務代行<i>×</i>店舗<i>×</i></span></div></div>
+<div class="mq" aria-hidden="true"><div><span>BEYOND POSSIBILITIES, TOGETHER.</span><span>BEYOND POSSIBILITIES, TOGETHER.</span><span>BEYOND POSSIBILITIES, TOGETHER.</span><span>BEYOND POSSIBILITIES, TOGETHER.</span></div></div>
 
 <section class="sec mix" id="mix">
-<span class="ghost" data-drift="1" aria-hidden="true">CROSS</span>
+<span class="ghost" data-drift="1" aria-hidden="true">STRENGTH</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>複数の事業を、まとめて相談できます</h2><p>営業の相談がAIの話になったり、出店の相談が事務の話になったりするのは、よくあることです。窓口は1つで大丈夫です。</p></div>
-<div class="mix-g">
-<div class="dia" aria-hidden="true"><svg viewBox="0 0 400 400">
-<circle class="ring" cx="200" cy="200" r="150"/><circle class="ring d" cx="200" cy="200" r="186"/>
-<path class="f" d="M94 94L306 306M306 94L94 306M94 94Q150 200 94 306"/>
-<path class="c c1" pathLength="1" d="M94 94Q200 152 306 94"/><path class="c c2" pathLength="1" d="M94 306Q200 248 306 306"/><path class="c c3" pathLength="1" d="M306 306Q248 200 306 94"/>
-<circle class="nd n1" cx="94" cy="94" r="9"/><circle class="nd n2" cx="306" cy="94" r="9"/><circle class="nd n3" cx="306" cy="306" r="9"/><circle class="nd n4" cx="94" cy="306" r="9"/></svg>
-<span class="lb" style="left:23.5%;top:13%">営業支援</span><span class="lb" style="left:76.5%;top:13%">AI</span><span class="lb" style="left:76.5%;top:87%">BPO</span><span class="lb" style="left:23.5%;top:87%">店舗</span>
-<svg class="mk" viewBox="65 65 765 615"><use href="#mk" x="65" y="65" width="765" height="615"/></svg></div>
-<ul class="combo">
-<li><i aria-hidden="true">A</i><h3>営業支援<span aria-hidden="true">×</span>AI</h3><p>顧客リストの整理や提案書の下書きはAIに任せて、営業担当が商談に出る時間を増やします。</p></li>
-<li><i aria-hidden="true">B</i><h3>店舗運営<span aria-hidden="true">×</span>BPO</h3><p>出店すると事務作業が一気に増えます。そこを引き受けて、店舗スタッフには接客に専念してもらいます。</p></li>
-<li><i aria-hidden="true">C</i><h3>BPO<span aria-hidden="true">×</span>AI</h3><p>まず業務を分析します。AIで効率化できる作業はAIに任せ、人が担うべき業務は人が引き受けます。</p></li>
-</ul></div></div></section>
+<div class="hd"><p class="tag" aria-hidden="true">STRENGTH</p><h2>XENの特長</h2></div>
+<ul class="pts">
+<li><h3>はじめから、<br>運用まで。</h3><p>計画だけ、作業だけでは終わりません。4つの事業すべてで、戦略づくりから日々の運用まで一括でお引き受けします。</p></li>
+<li><h3>人とAIの、<br>両方で。</h3><p>まず業務を分析します。AIで効率化できる作業はAIに任せ、人が担うべき業務は人が引き受けます。</p></li>
+<li><h3>窓口は、<br>ひとつ。</h3><p>営業、AI、業務代行、店舗。複数の事業にまたがるご相談も、まとめてお受けします。</p></li>
+</ul></div></section>
 
 <section class="sec" id="flow">
 <span class="ghost" data-drift="-1" aria-hidden="true">FLOW</span>
@@ -476,16 +448,6 @@ safe(function(){
  els.forEach(function(el){io.observe(el)});
 });
 
-/* 組み合わせの図：3つの例を順に光らせる */
-safe(function(){
- var sec=document.getElementById('mix');if(!sec||RM)return;
- var li=[].slice.call(sec.querySelectorAll('.combo li')),n=0,tm=0,seen=false;
- function set(i){n=i;sec.setAttribute('data-on',String(i+1))}
- function start(){stop();tm=setInterval(function(){set((n+1)%li.length)},4000)}
- function stop(){if(tm){clearInterval(tm);tm=0}}
- li.forEach(function(el,i){el.addEventListener('pointerenter',function(){set(i);stop()});el.addEventListener('pointerleave',function(){if(seen)start()})});
- if('IntersectionObserver' in window)new IntersectionObserver(function(en){seen=en[0].isIntersecting;if(seen){set(n);start()}else stop()},{threshold:.2}).observe(sec);
-});
 </script>
 <script>{
 // 送信先のURL。空の間は送信せず、その旨を表示する。
