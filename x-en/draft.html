@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="utf-8">
 <title>XEN株式会社 サイト案</title>
-<meta name="claude:search" content="XEN株式会社（ゼン）のコーポレートサイトのデザイン案。ロゴの5枚の羽根を光の線で立体に組み上げた最初の画面から始まり、社名の意味、4事業の工程、実績の枠、事業の組み合わせ、相談の流れ、会社概要、お問い合わせフォームが続く1ページ構成。実績の数字と事例は仮置きで、公開前に差し替える前提。">
+<meta name="claude:search" content="XEN株式会社（ゼン）のコーポレートサイトのデザイン案。ロゴの羽根を光の線で立体に組み上げた最初の画面から始まり、4事業の工程、実績の枠、事業の組み合わせ、ご相談の流れ、会社概要、お問い合わせフォームが続く。紺と青を基調にした1ページ構成。">
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="only light">
@@ -59,12 +59,12 @@ a{color:inherit}svg{display:block}
 .kick{display:inline-flex;align-items:center;gap:14px;font-weight:700;font-size:15px;letter-spacing:.12em;margin-bottom:clamp(8px,1.6vh,18px)}
 .kick::before{content:"";width:44px;height:1px;background:#fff}
 .kick span{font-size:13px;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:0 12px;line-height:26px;letter-spacing:.2em}
-h1{font-size:clamp(46px,13.4vw,112px);line-height:1.16;letter-spacing:.01em}
+h1{font-size:clamp(38px,11vw,104px);line-height:1.16;letter-spacing:.01em}
 h1 .ln{display:block;overflow:hidden;padding-block:.04em}
 h1 .ln>span{display:inline-block;animation:rise 1.1s var(--ease) .15s both}
 h1 .ln+.ln>span{animation-delay:.3s}
 @keyframes rise{from{transform:translateY(108%)}}
-@media(min-width:900px){h1{font-size:clamp(64px,7.5vw,102px);white-space:nowrap}h1 .ln{display:inline-block;vertical-align:top}}
+@media(min-width:900px){h1{font-size:clamp(52px,6.3vw,88px);white-space:nowrap}h1 .ln{display:inline-block;vertical-align:top}}
 .hero-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:20px clamp(24px,4vw,64px);align-items:end;margin-top:clamp(18px,3.4vh,40px);padding-top:clamp(16px,2.6vh,28px);border-top:1px solid rgba(255,255,255,.22)}
 .hero-foot>p{font-size:16px;line-height:1.8;color:rgba(255,255,255,.86);max-width:26em}
 .rail{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0}
@@ -79,8 +79,8 @@ h1 .ln+.ln>span{animation-delay:.3s}
  .still{top:25%;width:min(64vw,32svh)}}
 
 /* ---------- section common ---------- */
-.sec{position:relative;padding-block:clamp(84px,11vw,168px);overflow:clip;isolation:isolate}
-.ghost{position:absolute;z-index:-1;top:clamp(8px,2vw,32px);left:-2vw;font:700 clamp(84px,17vw,300px)/1 var(--en);letter-spacing:-.02em;white-space:nowrap;color:var(--bg,#fff);paint-order:stroke fill;-webkit-text-stroke:2px var(--g,rgba(30,48,156,.2));pointer-events:none;user-select:none;will-change:transform}
+.sec{position:relative;padding-block:calc(clamp(60px,12vw,200px) + clamp(44px,5vw,72px)) clamp(84px,11vw,168px);overflow:clip;isolation:isolate}
+.ghost{position:absolute;z-index:-1;top:clamp(8px,2vw,32px);left:-2vw;font:700 clamp(60px,12vw,200px)/1 var(--en);letter-spacing:-.02em;white-space:nowrap;color:var(--bg,#fff);paint-order:stroke fill;-webkit-text-stroke:2px var(--g,rgba(30,48,156,.2));pointer-events:none;user-select:none;will-change:transform}
 .hd{display:grid;gap:14px;max-width:46em}
 .tag{display:flex;align-items:center;gap:14px;font:500 13px/1 var(--en);letter-spacing:.2em;color:var(--tc,var(--blue))}
 .tag::after{content:"";width:56px;height:1px;background:currentColor}
@@ -88,63 +88,30 @@ h2{font-size:clamp(29px,4.3vw,60px);letter-spacing:.01em}
 .hd>p:last-child{font-size:clamp(16px,1.35vw,18px);color:var(--sc,var(--sub));max-width:36em}
 .dark{--bg:var(--navy);background:var(--navy);color:#fff;--tc:#9fb0ff;--sc:rgba(255,255,255,.8);--g:rgba(255,255,255,.13)}
 
-/* ---------- name ---------- */
-.name .blade{position:absolute;z-index:-1;right:-14vw;bottom:-10vw;width:74vw;max-width:1100px;--a:#eef1fd;--b:#eef1fd}
-.eq{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.15fr);align-items:stretch;margin-top:clamp(40px,6vw,88px);border-block:1px solid var(--navy)}
-.eq li{padding:clamp(22px,3.4vw,52px) 0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:clamp(14px,2vw,28px);text-align:center}
-.eq .gl{font:700 clamp(60px,11.5vw,188px)/.9 var(--en);color:var(--navy);height:1em;display:grid;place-items:center}
-.eq .gl.o{color:#fff;paint-order:stroke fill;-webkit-text-stroke:4px var(--blue)}
-.eq .gl svg{height:100%;width:auto}
-.eq h3{font-size:clamp(20px,2.6vw,36px);line-height:1.3}
-.eq small{display:block;font:500 13px/1.6 var(--en);letter-spacing:.2em;color:var(--blue)}
-.eq .op{font:300 clamp(26px,4vw,60px)/1 var(--en);color:var(--blue);justify-content:center;padding-inline:clamp(4px,1.4vw,24px)}
-.eq .res{background:var(--navy);color:#fff;--a:#fff;--b:#7d90ff}.eq .res small{color:#9fb0ff}
-@media(max-width:600px){.eq{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.eq .op.e{grid-column:1/-1;padding-block:10px;border-top:1px solid var(--line)}.eq .res{grid-column:1/-1}.eq .gl{font-size:72px}.eq .res .gl{font-size:96px}}
-
 /* ---------- service ---------- */
-.lanes{margin-top:clamp(40px,6vw,80px);border-top:1px solid rgba(255,255,255,.28)}
-.lane{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,5vw,80px);padding-block:clamp(32px,4.4vw,60px);border-bottom:1px solid rgba(255,255,255,.28);align-items:center;scroll-margin-top:64px}
+.lanes{margin-top:clamp(40px,6vw,80px);border-top:1px solid rgba(255,255,255,.2)}
+.lane{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,5vw,80px);padding-block:clamp(36px,4.8vw,68px);border-bottom:1px solid rgba(255,255,255,.2);align-items:end;scroll-margin-top:64px}
 .lane-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px clamp(14px,2vw,26px)}
 .lane .no{grid-row:1/4;font:300 clamp(38px,4.6vw,68px)/1 var(--en);color:#7d90ff;letter-spacing:-.02em}
 .lane h3{font-size:clamp(23px,2.5vw,34px)}
 .lane .desc{font-size:clamp(16px,1.3vw,18px);line-height:1.75}
-.lane .for{font-size:15px;line-height:1.7;color:rgba(255,255,255,.72);margin-top:4px;padding-left:14px;border-left:2px solid #7d90ff}
-.trk{position:relative}
-.span{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:700;letter-spacing:.14em;color:rgba(255,255,255,.7);margin-bottom:22px}
-.span b{flex:1;display:flex;align-items:center;gap:12px;color:#fff;white-space:nowrap}
-.span b::before,.span b::after{content:"";flex:1;height:7px;border:1px solid rgba(255,255,255,.5);border-bottom:0}
-.span b::before{border-right:0}.span b::after{border-left:0}
-.trk ol{position:relative;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));padding-top:34px}
-.trk ol::before,.trk .fill{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:rgba(255,255,255,.2)}
-.trk .fill{background:linear-gradient(90deg,#5b73ff,#fff);transform-origin:left;transition:transform 1.8s var(--ease)}
-.trk ol::after{content:"";position:absolute;right:-1px;top:4px;width:12px;height:12px;border-top:2px solid #fff;border-right:2px solid #fff;rotate:45deg;transition:opacity .4s 1.5s}
-.trk li{position:relative;text-align:center;font-weight:700;font-size:clamp(14px,1.2vw,17px);line-height:1.45;padding-inline:4px}
-.trk li::before{content:"";position:absolute;left:50%;top:-34px;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;border:5px solid var(--navy);box-shadow:0 0 0 2px #fff;transition:background .4s,box-shadow .4s;transition-delay:calc(var(--i)*.28s + .15s)}
+.lane .for{font-size:15px;line-height:1.7;color:rgba(255,255,255,.72);margin-top:8px}
+.trk ol{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:3px;align-items:end}
+.trk li{--k:calc(var(--i)/(var(--n) - 1));display:flex;flex-direction:column;justify-content:space-between;gap:14px;min-height:calc(96px + var(--i)*24px);padding:14px 16px 16px;background:rgb(91 115 255/calc(.16 + var(--k)*.7));transition:clip-path .7s var(--ease),opacity .5s;transition-delay:calc(var(--i)*.14s + .1s)}
 .trk li:nth-child(1){--i:0}.trk li:nth-child(2){--i:1}.trk li:nth-child(3){--i:2}.trk li:nth-child(4){--i:3}.trk li:nth-child(5){--i:4}
-.trk li i{display:block;font:300 13px/1.9 var(--en);font-style:normal;color:#9fb0ff}
-.run{position:absolute;left:0;right:0;top:0;height:20px;pointer-events:none;display:none}
-.run::after{content:"";position:absolute;left:-5px;top:5px;width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 0 5px rgba(125,144,255,.35)}
-.anim .run{display:block;animation:runx 4.2s linear infinite}
-@keyframes runx{0%{transform:translateX(0);opacity:0}6%{opacity:1}94%{opacity:1}100%{transform:translateX(100%);opacity:0}}
-.anim .lane:not(.on) .fill{transform:scaleX(0)}
-.anim .lane:not(.on) .trk li::before{background:var(--navy);box-shadow:0 0 0 2px rgba(255,255,255,.4)}
-.anim .lane:not(.on) .trk ol::after{opacity:.3}
-.anim .lane:not(.on) .run{animation:none;opacity:0}
+.trk li:last-child{background:#fff;color:var(--navy)}
+.trk i{font:300 clamp(20px,2vw,28px)/1 var(--en);font-style:normal;letter-spacing:-.01em;color:rgba(255,255,255,.82)}
+.trk li:last-child i{color:var(--blue)}
+.trk b{font-weight:700;font-size:clamp(15px,1.25vw,18px);line-height:1.4}
+.anim .lane:not(.on) .trk li{clip-path:inset(100% 0 0 0);opacity:0}
+.anim .lane.on .trk li{clip-path:inset(0)}
 @media(max-width:899px){.lane{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){
- .span{margin-bottom:14px}
- .trk ol{grid-template-columns:minmax(0,1fr);padding:0 0 0 44px}
- .trk ol::before,.trk .fill{left:9px;right:auto;top:0;bottom:0;width:2px;height:auto}
- .trk .fill{background:linear-gradient(180deg,#5b73ff,#fff);transform-origin:top}
- .anim .lane:not(.on) .fill{transform:scaleY(0)}
- .trk ol::after{right:auto;left:4px;top:auto;bottom:0;rotate:135deg}
- .trk li{text-align:left;font-size:17px;display:flex;align-items:center;gap:12px;min-height:54px;padding:0}
- .trk li:last-child{margin-bottom:18px}
- .trk li::before{left:-44px;top:50%;margin:-10px 0 0}
- .run{left:0;right:auto;width:20px;height:100%}.run::after{left:5px;top:-5px}
- .anim .run{animation-name:runy}
+ .trk ol{grid-template-columns:minmax(0,1fr)}
+ .trk li{flex-direction:row;justify-content:flex-start;align-items:center;gap:16px;min-height:56px;padding:10px 16px}
+ .trk i{font-size:18px;width:2em}.trk b{font-size:17px}
+ .anim .lane:not(.on) .trk li{clip-path:inset(0 100% 0 0)}
 }
-@keyframes runy{0%{transform:translateY(0);opacity:0}6%{opacity:1}94%{opacity:1}100%{transform:translateY(100%);opacity:0}}
 
 /* ---------- works ---------- */
 .note{display:inline-flex;align-items:center;gap:10px;margin-top:8px;font-size:14px;font-weight:700;line-height:1.6;color:var(--navy);border:1px dashed var(--navy);padding:6px 14px;width:fit-content;max-width:100%}
@@ -290,8 +257,8 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 
 <header class="bar"><div class="in">
 <a class="brand" href="#top" aria-label="XEN株式会社 ページの先頭へ"><svg viewBox="65 65 765 615" aria-hidden="true"><use href="#mk" x="65" y="65" width="765" height="615"/></svg>XEN<small>株式会社</small></a>
-<nav class="nav" aria-label="メニュー"><a href="#name">社名の意味</a><a href="#service">事業内容</a><a href="#works">実績</a><a href="#company">会社概要</a><a class="cta" href="#contact">お問い合わせ</a></nav>
-<details class="menu"><summary aria-label="メニューを開く">メニュー<i></i></summary><ul><li><a href="#name">社名の意味</a></li><li><a href="#service">事業内容</a></li><li><a href="#works">実績</a></li><li><a href="#flow">相談の流れ</a></li><li><a href="#company">会社概要</a></li><li><a href="#contact">お問い合わせ</a></li></ul></details>
+<nav class="nav" aria-label="メニュー"><a href="#service">事業内容</a><a href="#works">実績</a><a href="#flow">ご相談の流れ</a><a href="#company">会社概要</a><a class="cta" href="#contact">お問い合わせ</a></nav>
+<details class="menu"><summary aria-label="メニューを開く">メニュー<i></i></summary><ul><li><a href="#service">事業内容</a></li><li><a href="#works">実績</a></li><li><a href="#flow">ご相談の流れ</a></li><li><a href="#company">会社概要</a></li><li><a href="#contact">お問い合わせ</a></li></ul></details>
 </div><div id="prog" aria-hidden="true"></div></header>
 
 <main>
@@ -305,9 +272,9 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <div class="meta" aria-hidden="true"><div class="in"><span>XEN INC.</span><span><i>NAHA, OKINAWA — </i>EST. 2026</span></div></div>
 <div class="in hero-body">
 <p class="kick">XEN株式会社<span>ゼン</span></p>
-<h1><span class="ln"><span>はじめから、</span></span><span class="ln"><span>終わりまで。</span></span></h1>
+<h1><span class="ln"><span>やり切るまでが、</span></span><span class="ln"><span>仕事です。</span></span></h1>
 <div class="hero-foot">
-<p>XEN（ゼン）は、沖縄・那覇の会社です。営業支援、AI、業務代行、店舗。4つの事業を、一括で担います。</p>
+<p>沖縄・那覇を拠点に、営業支援、AIコンサルティング、BPO、店舗開発・運営の4事業を手がけています。</p>
 <ol class="rail">
 <li><a href="#s1"><span class="no">01</span><span class="nm">統合型営業支援</span></a></li>
 <li><a href="#s2"><span class="no">02</span><span class="nm">AIコンサルティング</span></a></li>
@@ -316,38 +283,25 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 </ol></div></div>
 </section>
 
-<section class="sec name" id="name">
-<span class="ghost" data-drift="-1" aria-hidden="true">X × EN</span>
-<svg class="blade" viewBox="65 65 765 615" aria-hidden="true" data-rise><use href="#mk" x="65" y="65" width="765" height="615"/></svg>
-<div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">NAME</p><h2>XENと書いて、ゼンと読みます。</h2><p>Xは「可能性」。ENは「円」と「縁」。その組み合わせが、XENという社名です。</p></div>
-<ul class="eq">
-<li><span class="gl" aria-hidden="true">X</span><div><small aria-hidden="true">POSSIBILITY</small><h3>X は、可能性</h3></div></li>
-<li class="op" aria-hidden="true">×</li>
-<li><span class="gl o" aria-hidden="true">EN</span><div><small aria-hidden="true">EN / EN</small><h3>EN は、円と縁</h3></div></li>
-<li class="op e" aria-hidden="true">=</li>
-<li class="res"><span class="gl" aria-hidden="true"><svg viewBox="65 65 765 615"><use href="#mk" x="65" y="65" width="765" height="615"/></svg></span><div><small aria-hidden="true">XEN</small><h3>XEN（ゼン）</h3></div></li>
-</ul></div></section>
-
 <section class="sec dark" id="service">
 <span class="ghost" data-drift="1" aria-hidden="true">SERVICE</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">SERVICE</p><h2>4つの事業。どれも、はじめから終わりまで。</h2><p>途中で別の会社に引き継ぐ必要はありません。下の線の端から端までを、XENが続けて担当します。</p></div>
+<div class="hd"><p class="tag" aria-hidden="true">SERVICE</p><h2>事業内容</h2><p>4つの事業とも、計画づくりから日々の運用まで一括でお引き受けします。</p></div>
 <ul class="lanes">
-<li class="lane" id="s1"><div class="lane-h"><span class="no" aria-hidden="true">01</span><h3>統合型営業支援</h3><p class="desc">戦略策定から集客・営業実行・組織構築まで一括支援。</p><p class="for">売上を伸ばしたいが、営業の人手も仕組みも足りない会社へ</p></div>
-<div class="trk" style="--n:4"><p class="span" aria-hidden="true"><span>はじめ</span><b>一括支援</b><span>終わり</span></p><ol><li><i>01</i>戦略策定</li><li><i>02</i>集客</li><li><i>03</i>営業実行</li><li><i>04</i>組織構築</li><span class="fill" aria-hidden="true"></span><span class="run" aria-hidden="true"></span></ol></div></li>
-<li class="lane" id="s2"><div class="lane-h"><span class="no" aria-hidden="true">02</span><h3>AIコンサルティング</h3><p class="desc">AIの導入・開発から運用・人材育成まで一括支援。</p><p class="for">AIを使いたいが、何から始めればよいか分からない会社へ</p></div>
-<div class="trk" style="--n:4"><p class="span" aria-hidden="true"><span>はじめ</span><b>一括支援</b><span>終わり</span></p><ol><li><i>01</i>導入</li><li><i>02</i>開発</li><li><i>03</i>運用</li><li><i>04</i>人材育成</li><span class="fill" aria-hidden="true"></span><span class="run" aria-hidden="true"></span></ol></div></li>
-<li class="lane" id="s3"><div class="lane-h"><span class="no" aria-hidden="true">03</span><h3>BPO（業務代行）</h3><p class="desc">バックオフィスから制作・システム運用まで一括代行。</p><p class="for">日々の事務や制作に追われ、本業に時間を使えない会社へ</p></div>
-<div class="trk" style="--n:3"><p class="span" aria-hidden="true"><span>はじめ</span><b>一括代行</b><span>終わり</span></p><ol><li><i>01</i>バックオフィス</li><li><i>02</i>制作</li><li><i>03</i>システム運用</li><span class="fill" aria-hidden="true"></span><span class="run" aria-hidden="true"></span></ol></div></li>
-<li class="lane" id="s4"><div class="lane-h"><span class="no" aria-hidden="true">04</span><h3>店舗開発・運営</h3><p class="desc">店舗の企画・開発から出店・運営・多店舗展開まで対応。</p><p class="for">店を出したい、今ある店を増やしたい会社へ</p></div>
-<div class="trk" style="--n:5"><p class="span" aria-hidden="true"><span>はじめ</span><b>すべて対応</b><span>終わり</span></p><ol><li><i>01</i>企画</li><li><i>02</i>開発</li><li><i>03</i>出店</li><li><i>04</i>運営</li><li><i>05</i>多店舗展開</li><span class="fill" aria-hidden="true"></span><span class="run" aria-hidden="true"></span></ol></div></li>
+<li class="lane" id="s1"><div class="lane-h"><span class="no" aria-hidden="true">01</span><h3>統合型営業支援</h3><p class="desc">戦略策定から集客・営業実行・組織構築まで一括支援。</p><p class="for">営業の人手や仕組みが足りないときに</p></div>
+<div class="trk"><ol style="--n:4"><li><i aria-hidden="true">01</i><b>戦略策定</b></li><li><i aria-hidden="true">02</i><b>集客</b></li><li><i aria-hidden="true">03</i><b>営業実行</b></li><li><i aria-hidden="true">04</i><b>組織構築</b></li></ol></div></li>
+<li class="lane" id="s2"><div class="lane-h"><span class="no" aria-hidden="true">02</span><h3>AIコンサルティング</h3><p class="desc">AIの導入・開発から運用・人材育成まで一括支援。</p><p class="for">AIを入れたいが、何から始めるか決まっていないときに</p></div>
+<div class="trk"><ol style="--n:4"><li><i aria-hidden="true">01</i><b>導入</b></li><li><i aria-hidden="true">02</i><b>開発</b></li><li><i aria-hidden="true">03</i><b>運用</b></li><li><i aria-hidden="true">04</i><b>人材育成</b></li></ol></div></li>
+<li class="lane" id="s3"><div class="lane-h"><span class="no" aria-hidden="true">03</span><h3>BPO（業務代行）</h3><p class="desc">バックオフィスから制作・システム運用まで一括代行。</p><p class="for">事務や制作に手を取られて、本業が進まないときに</p></div>
+<div class="trk"><ol style="--n:3"><li><i aria-hidden="true">01</i><b>バックオフィス</b></li><li><i aria-hidden="true">02</i><b>制作</b></li><li><i aria-hidden="true">03</i><b>システム運用</b></li></ol></div></li>
+<li class="lane" id="s4"><div class="lane-h"><span class="no" aria-hidden="true">04</span><h3>店舗開発・運営</h3><p class="desc">店舗の企画・開発から出店・運営・多店舗展開まで対応。</p><p class="for">新しく出店したいとき、店舗を増やしたいときに</p></div>
+<div class="trk"><ol style="--n:5"><li><i aria-hidden="true">01</i><b>企画</b></li><li><i aria-hidden="true">02</i><b>開発</b></li><li><i aria-hidden="true">03</i><b>出店</b></li><li><i aria-hidden="true">04</i><b>運営</b></li><li><i aria-hidden="true">05</i><b>多店舗展開</b></li></ol></div></li>
 </ul></div></section>
 
 <section class="sec" id="works">
 <span class="ghost" data-drift="-1" aria-hidden="true">WORKS</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">WORKS</p><h2>実績</h2><p>支援の結果を、数字と事例でお見せします。</p><p class="note">この欄の数字と事例は仮置きです。公開前に実際の内容へ差し替えます。</p></div>
+<div class="hd"><p class="tag" aria-hidden="true">WORKS</p><h2>実績</h2><p class="note">この欄の数字と事例は仮置きです。公開前に実際の内容へ差し替えます。</p></div>
 <dl class="nums">
 <div><dt>支援した会社</dt><dd><span><b>0</b></span><span style="--d:1"><b>0</b></span><small>社</small></dd></div>
 <div><dt>契約の継続率</dt><dd><span style="--d:2"><b>0</b></span><span style="--d:3"><b>0</b></span><small>%</small></dd></div>
@@ -364,7 +318,7 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <section class="sec mix" id="mix">
 <span class="ghost" data-drift="1" aria-hidden="true">CROSS</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>事業を組み合わせて、相談できます。</h2><p>課題は1つの事業に収まらないことがあります。窓口は1つのまま、必要な事業をつなぎます。</p></div>
+<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>複数の事業を、まとめて相談できます</h2><p>営業の相談がAIの話になったり、出店の相談が事務の話になったりするのは、よくあることです。窓口は1つで大丈夫です。</p></div>
 <div class="mix-g">
 <div class="dia" aria-hidden="true"><svg viewBox="0 0 400 400">
 <circle class="ring" cx="200" cy="200" r="150"/><circle class="ring d" cx="200" cy="200" r="186"/>
@@ -374,20 +328,20 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <span class="lb" style="left:23.5%;top:13%">営業支援</span><span class="lb" style="left:76.5%;top:13%">AI</span><span class="lb" style="left:76.5%;top:87%">BPO</span><span class="lb" style="left:23.5%;top:87%">店舗</span>
 <svg class="mk" viewBox="65 65 765 615"><use href="#mk" x="65" y="65" width="765" height="615"/></svg></div>
 <ul class="combo">
-<li><i aria-hidden="true">A</i><h3>営業支援<span aria-hidden="true">×</span>AI</h3><p>顧客情報の整理や提案書の下書きをAIに任せ、営業担当は商談に時間を使えるようにします。</p></li>
-<li><i aria-hidden="true">B</i><h3>店舗運営<span aria-hidden="true">×</span>BPO</h3><p>出店後に増える事務作業を代行し、店舗のスタッフが接客に集中できるようにします。</p></li>
-<li><i aria-hidden="true">C</i><h3>BPO<span aria-hidden="true">×</span>AI</h3><p>代行する業務の手順を見直し、AIで減らせる作業から減らしていきます。</p></li>
+<li><i aria-hidden="true">A</i><h3>営業支援<span aria-hidden="true">×</span>AI</h3><p>顧客リストの整理や提案書の下書きはAIに任せて、営業担当が商談に出る時間を増やします。</p></li>
+<li><i aria-hidden="true">B</i><h3>店舗運営<span aria-hidden="true">×</span>BPO</h3><p>出店すると事務作業が一気に増えます。そこを引き受けて、店舗スタッフには接客に専念してもらいます。</p></li>
+<li><i aria-hidden="true">C</i><h3>BPO<span aria-hidden="true">×</span>AI</h3><p>お預かりした業務は、手順を見直すところから始めます。AIで済む作業はAIに回します。</p></li>
 </ul></div></div></section>
 
 <section class="sec" id="flow">
 <span class="ghost" data-drift="-1" aria-hidden="true">FLOW</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">FLOW</p><h2>相談から始まるまで</h2><p>どの事業に当てはまるか、決まっていなくても構いません。</p></div>
+<div class="hd"><p class="tag" aria-hidden="true">FLOW</p><h2>ご相談の流れ</h2><p>「どの事業に当てはまるか分からない」という段階でも大丈夫です。</p></div>
 <ol class="steps">
-<li><b aria-hidden="true"></b><h3>話を聞く</h3><p>今の状況と、困っていることを伺います。</p></li>
-<li><b aria-hidden="true"></b><h3>提案する</h3><p>進め方と費用をまとめてお渡しします。</p></li>
-<li><b aria-hidden="true"></b><h3>実行する</h3><p>内容に納得いただいてから始めます。</p></li>
-<li><b aria-hidden="true"></b><h3>根付かせる</h3><p>結果を一緒に確認し、社内で続けられる形に整えます。</p></li>
+<li><b aria-hidden="true"></b><h3>ヒアリング</h3><p>まずは現状とお困りごとを聞かせてください。</p></li>
+<li><b aria-hidden="true"></b><h3>ご提案</h3><p>進め方と費用をまとめてご提案します。</p></li>
+<li><b aria-hidden="true"></b><h3>支援開始</h3><p>ご納得いただけたら、契約のうえ支援を始めます。</p></li>
+<li><b aria-hidden="true"></b><h3>振り返り</h3><p>結果を一緒に振り返り、次の打ち手を決めます。</p></li>
 </ol></div></section>
 
 <section class="sec co" id="company">
@@ -408,7 +362,7 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <section class="sec ct" id="contact">
 <span class="ghost" data-drift="-1" aria-hidden="true">CONTACT</span>
 <div class="in ct-g">
-<div><div class="hd"><p class="tag" aria-hidden="true">CONTACT</p><h2>お問い合わせ</h2><p>まずは、今の状況をお聞かせください。電話、メール、フォームのどれでも受け付けます。</p></div>
+<div><div class="hd"><p class="tag" aria-hidden="true">CONTACT</p><h2>お問い合わせ</h2><p>お電話、メール、フォームのいずれでも承ります。お気軽にご連絡ください。</p></div>
 <div class="way"><a href="tel:07038033949"><span>電話</span><b>070-3803-3949</b></a><a href="mailto:info@x-en.jp"><span>メール</span><b>info@x-en.jp</b></a></div></div>
 <form id="form">
 <label for="company-name">会社名<input id="company-name" name="company" autocomplete="organization"></label>
@@ -427,7 +381,7 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <footer><div class="in ft">
 <div><a class="brand" href="#top"><svg viewBox="65 65 765 615" aria-hidden="true"><use href="#mk" x="65" y="65" width="765" height="615"/></svg>XEN<small>株式会社</small></a>
 <address>〒900-0015 沖縄県那覇市久茂地2-2-2 <span class="nw">タイムスビル2F</span><br><a href="tel:07038033949">070-3803-3949</a>　<a href="mailto:info@x-en.jp">info@x-en.jp</a></address></div>
-<ul><li><a href="#name">社名の意味</a></li><li><a href="#service">事業内容</a></li><li><a href="#works">実績</a></li><li><a href="#flow">相談の流れ</a></li><li><a href="#company">会社概要</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
+<ul><li><a href="#service">事業内容</a></li><li><a href="#works">実績</a></li><li><a href="#flow">ご相談の流れ</a></li><li><a href="#company">会社概要</a></li><li><a href="#contact">お問い合わせ</a></li></ul>
 <p class="cp">© 2026 XEN Inc.</p></div>
 <p class="word" aria-hidden="true">XEN</p></footer>
 
