@@ -167,31 +167,31 @@ h2{font-size:clamp(29px,4.3vw,60px);letter-spacing:.01em}
 @media(max-width:899px){.pts{grid-template-columns:minmax(0,1fr)}.pts li,.pts li+li{padding:28px 0;border-left:0}.pts li+li{border-top:1px solid rgba(255,255,255,.3)}}
 
 .cross{--bg:var(--ink);background:var(--ink) radial-gradient(70% 60% at 78% 55%,rgba(46,68,190,.5),rgba(7,13,31,0) 70%);color:#fff;--tc:#c3ccff;--sc:rgba(255,255,255,.84);--g:rgba(255,255,255,.12)}
-.xg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px clamp(32px,6vw,96px);align-items:center;margin-top:clamp(36px,5vw,72px)}
-.xpick{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.xpick button{position:relative;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:20px;min-height:clamp(110px,13vw,170px);padding:16px 18px 18px;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.04);color:#fff;font:inherit;text-align:left;cursor:pointer;transition:background .3s,color .3s,border-color .3s,transform .3s var(--ease)}
-.xpick button i{font:300 15px/1 var(--en);font-style:normal;letter-spacing:.1em;color:#9fb0ff}
-.xpick button b{font-size:clamp(22px,2.6vw,36px);font-weight:900;line-height:1.2}
-.xpick button::after{content:"";position:absolute;top:14px;right:14px;width:22px;height:22px;border-radius:50%;border:1px solid rgba(255,255,255,.5);transition:.3s}
-.xpick button:hover{border-color:#fff;background:rgba(255,255,255,.1)}
-.xpick button:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
-.xpick button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff;transform:translateY(-4px)}
-.xpick button[aria-pressed="true"] i{color:var(--blue)}
-.xpick button[aria-pressed="true"]::after{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 5px #fff}
-.xx{position:absolute;left:50%;top:50%;translate:-50% -50%;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--gold);color:var(--gold);font:300 22px/1 var(--en);pointer-events:none}
-.xout{min-height:clamp(260px,24vw,330px);display:flex;flex-direction:column;border-top:2px solid var(--gold);padding-top:clamp(18px,2vw,28px)}
-.xn{display:flex;align-items:baseline;gap:12px;font:300 13px/1 var(--en);letter-spacing:.18em;color:#c3ccff}
-.xn b{font:500 clamp(30px,3.4vw,46px)/1 var(--en);letter-spacing:0;color:var(--gold)}
-.xout h3{display:flex;flex-wrap:wrap;align-items:center;gap:4px .4em;font-size:clamp(26px,3.4vw,50px);font-weight:900;line-height:1.25;margin-top:clamp(16px,2vw,26px)}
-.xout h3 i{font:300 .7em/1 var(--en);font-style:normal;color:var(--gold)}
-#xd{font-size:clamp(16px,1.4vw,19px);line-height:1.9;color:rgba(255,255,255,.9);margin-top:14px;max-width:30em}
-.xdots{display:flex;gap:6px;margin-top:auto;padding-top:24px}
-.xdots i{flex:1;max-width:36px;height:3px;background:rgba(255,255,255,.22);transition:background .3s}
-.xdots i.on{background:var(--gold)}
-.xout.sw h3,.xout.sw #xd{animation:xsw .55s var(--ease) both}.xout.sw #xd{animation-delay:.08s}
-@keyframes xsw{from{opacity:0;transform:translateY(14px)}}
-@media(prefers-reduced-motion:reduce){.xout.sw h3,.xout.sw #xd{animation:none}.xpick button{transition:none}}
-@media(max-width:899px){.xg{grid-template-columns:minmax(0,1fr)}.xout{min-height:290px}}
+.rel{position:relative;margin:clamp(40px,5vw,72px) auto 0;max-width:1080px;aspect-ratio:1080/600}
+.rel>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rel line{stroke:rgba(159,176,255,.5);stroke-width:1.5;vector-effect:non-scaling-stroke;stroke-dasharray:2 7;transition:stroke .4s,stroke-width .4s}
+.rel line.on{stroke:var(--gold);stroke-width:3;stroke-dasharray:10 8}
+.rn,.rl,.rc{position:absolute;translate:-50% -50%}
+.rn{width:clamp(88px,13vw,156px);aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#101c45;border:1px solid rgba(255,255,255,.55);box-shadow:0 0 0 8px rgba(91,115,255,.12);transition:background .4s,color .4s,box-shadow .4s,scale .4s var(--ease)}
+.rn i{font:300 13px/1 var(--en);font-style:normal;letter-spacing:.1em;color:#9fb0ff}
+.rn b{font-size:clamp(17px,2.2vw,28px);font-weight:900;line-height:1.2}
+.rn.on{background:#fff;color:var(--navy);border-color:#fff;box-shadow:0 0 0 8px rgba(220,182,110,.3),0 0 50px rgba(220,182,110,.45);scale:1.06}
+.rn.on i{color:var(--blue)}
+.rc{left:50%;top:50%;width:clamp(64px,9vw,112px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:var(--ink);border:1px solid var(--gold);box-shadow:0 0 60px rgba(91,115,255,.6);--a:#fff;--b:#7d90ff}
+.rc svg{width:58%}
+.rl{font:inherit;font-size:clamp(12px,1.25vw,16px);font-weight:700;line-height:1.35;white-space:nowrap;color:#fff;background:#16245a;border:1px solid rgba(255,255,255,.4);border-radius:99px;padding:.5em 1.1em;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.rl:hover{border-color:#fff}
+.rl:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.rl.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.rcap{max-width:760px;margin:clamp(28px,4vw,56px) auto 0;padding-top:clamp(18px,2vw,26px);border-top:2px solid var(--gold);text-align:center;min-height:9.5em}
+.rcap h3{display:flex;justify-content:center;align-items:center;gap:.4em;font-size:clamp(22px,2.6vw,36px);font-weight:900}
+.rcap h3 i{font:300 .7em/1 var(--en);font-style:normal;color:var(--gold)}
+.rcap p{margin-top:10px;font-size:clamp(16px,1.4vw,18px);line-height:1.9;color:rgba(255,255,255,.9)}
+.rcap.sw h3,.rcap.sw p{animation:xsw .5s var(--ease) both}
+@keyframes xsw{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:no-preference){.rel line.on{animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-18}}.rc{animation:pulse 4s ease-in-out infinite alternate}@keyframes pulse{to{box-shadow:0 0 90px rgba(91,115,255,.95)}}}
+@media(prefers-reduced-motion:reduce){.rcap.sw h3,.rcap.sw p{animation:none}}
+@media(max-width:640px){.rel{aspect-ratio:350/500}.rl{white-space:normal;text-align:center;text-wrap:balance;font-size:11.5px;max-width:7.6em;padding:.45em .8em;border-radius:14px}.rcap{min-height:12em}}
 
 /* ---------- flow ---------- */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(40px,6vw,84px);counter-reset:s}
@@ -243,9 +243,9 @@ input:not([type=checkbox]):focus,textarea:focus{outline:0;border-color:var(--blu
 input[type=checkbox]{width:22px;height:22px;flex:none;accent-color:var(--blue);margin:0}
 details.pp summary{cursor:pointer;min-height:44px;line-height:44px;font-size:15px;text-decoration:underline;text-underline-offset:5px;width:fit-content}
 details.pp p{font-size:15px;color:var(--sub);background:var(--pale);padding:14px 16px}
-button{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;font:900 18px/1 var(--jp);color:#fff;background:var(--navy);border:0;padding:0 28px;min-height:68px;cursor:pointer;transition:background .3s}
-button::after{content:"→";font:300 24px/1 var(--en);transition:transform .35s var(--ease)}
-button:hover{background:var(--blue)}button:hover::after{transform:translateX(8px)}button:disabled{opacity:.6}
+form button{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%;font:900 18px/1 var(--jp);color:#fff;background:var(--navy);border:0;padding:0 28px;min-height:68px;cursor:pointer;transition:background .3s}
+form button::after{content:"→";font:300 24px/1 var(--en);transition:transform .35s var(--ease)}
+form button:hover{background:var(--blue)}form button:hover::after{transform:translateX(8px)}form button:disabled{opacity:.6}
 #msg:not(:empty){background:var(--pale);border-left:4px solid var(--blue);padding:14px 18px;font-weight:700}
 @media(max-width:899px){.ct-g{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){form{grid-template-columns:minmax(0,1fr);margin-inline:-4px}}
@@ -351,15 +351,14 @@ footer{background:var(--ink);color:#fff;--a:#fff;--b:#7d90ff;overflow:clip;borde
 <section class="sec cross" id="cross">
 <span class="ghost" data-drift="-1" aria-hidden="true">CROSS</span>
 <div class="in">
-<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>事業の組み合わせは11通り</h2><p>気になる事業を2つ以上選んでみてください。組み合わせによって、できることが変わります。</p></div>
-<div class="xg">
-<div class="xpick" role="group" aria-label="組み合わせる事業を選ぶ"><button type="button" data-b="1" aria-pressed="true"><i aria-hidden="true">01</i><b>営業支援</b></button><button type="button" data-b="2" aria-pressed="true"><i aria-hidden="true">02</i><b>AI</b></button><button type="button" data-b="4" aria-pressed="false"><i aria-hidden="true">03</i><b>BPO</b></button><button type="button" data-b="8" aria-pressed="false"><i aria-hidden="true">04</i><b>店舗</b></button><span class="xx" aria-hidden="true">×</span></div>
-<div class="xout" aria-live="polite">
-<p class="xn"><span>COMBINATION</span><b id="xi">01</b><span>/ 11</span></p>
-<h3 id="xt">営業支援<i>×</i>AI</h3>
-<p id="xd">提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。</p>
-<div class="xdots" id="xdots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-</div></div></div></section>
+<div class="hd"><p class="tag" aria-hidden="true">CROSS</p><h2>4つの事業のつながり</h2><p>4つの事業は、組み合わせて使えます。線の上の言葉を押すと、その組み合わせの内容が出ます。</p></div>
+<div class="rel">
+<svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line x1="18" y1="16" x2="82" y2="16"/><line x1="82" y1="16" x2="82" y2="84"/><line x1="82" y1="84" x2="18" y2="84"/><line x1="18" y1="84" x2="18" y2="16"/><line x1="18" y1="16" x2="82" y2="84"/><line x1="82" y1="16" x2="18" y2="84"/></svg>
+<span class="rc" aria-hidden="true"><svg viewBox="65 65 765 615"><use href="#mk" x="65" y="65" width="765" height="615"/></svg></span>
+<span class="rn" style="left:18%;top:16%"><i>01</i><b>営業支援</b></span><span class="rn" style="left:82%;top:16%"><i>02</i><b>AI</b></span><span class="rn" style="left:82%;top:84%"><i>03</i><b>BPO</b></span><span class="rn" style="left:18%;top:84%"><i>04</i><b>店舗</b></span><button type="button" class="rl" style="left:50%;top:16%" data-a="0" data-b="1" data-t="営業支援×AI" data-d="提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。">商談の時間を増やす</button><button type="button" class="rl" style="left:82%;top:50%" data-a="1" data-b="2" data-t="AI×BPO" data-d="AIで効率化できる作業はAIに任せ、残る業務は代行でお引き受けします。">AIと人で分担する</button><button type="button" class="rl" style="left:50%;top:84%" data-a="2" data-b="3" data-t="BPO×店舗" data-d="経理や採用などの事務を代行し、店舗スタッフが接客に専念できるようにします。">店舗の事務を代行</button><button type="button" class="rl" style="left:18%;top:50%" data-a="3" data-b="0" data-t="店舗×営業支援" data-d="営業の仕組みを使って、店舗の集客を伸ばします。">集客を伸ばす</button><button type="button" class="rl" style="left:37%;top:36%" data-a="0" data-b="2" data-t="営業支援×BPO" data-d="見積や契約まわりの事務を代行し、営業担当が商談に集中できるようにします。">営業事務を代行</button><button type="button" class="rl" style="left:63%;top:36%" data-a="1" data-b="3" data-t="AI×店舗" data-d="売上データの分析や問い合わせ対応にAIを使い、店舗運営の手間を減らします。">運営の手間を減らす</button>
+</div>
+<div class="rcap" aria-live="polite"><h3 id="rt">営業支援<i>×</i>AI</h3><p id="rd">提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。</p></div>
+</div></section>
 
 <section class="sec" id="flow">
 <span class="ghost" data-drift="-1" aria-hidden="true">FLOW</span>
@@ -488,21 +487,19 @@ safe(function(){
  els.forEach(function(el){io.observe(el)});
 });
 
-/* 事業の組み合わせ：選んだ事業に合わせて内容を出す。触るまでは順に見せる */
+/* 事業のつながりの図：線を順に光らせ、押した線の内容を出す */
 safe(function(){
  var sec=document.getElementById('cross');if(!sec)return;
- var N=['営業支援','AI','BPO','店舗'],C={3:'提案書の下書きやリストの整理をAIに任せて、商談に使える時間を増やします。',5:'見積や契約まわりの事務を代行し、営業担当が商談に集中できるようにします。',9:'営業の仕組みを使って、店舗の集客を伸ばします。',6:'AIで効率化できる作業はAIに任せ、残る業務は代行でお引き受けします。',10:'売上データの分析や問い合わせ対応にAIを使い、店舗運営の手間を減らします。',12:'経理や採用などの事務を代行し、店舗スタッフが接客に専念できるようにします。',7:'集客から受注後の事務までを、AIと代行でひと続きに回します。',11:'営業とAIの仕組みを、店舗の集客と運営の両方に活かします。',13:'店舗の集客と裏方の事務を、まとめてお引き受けします。',14:'店舗の事務をAIと代行で減らし、店舗が増えても回る体制をつくります。',15:'売上づくり、業務の効率化、店舗展開まで、会社全体をまとめて支援します。'},
-  O=[3,6,9,5,10,12,7,14,11,13,15],bs=[].slice.call(sec.querySelectorAll('.xpick button')),out=sec.querySelector('.xout'),
-  xi=document.getElementById('xi'),xt=document.getElementById('xt'),xd=document.getElementById('xd'),ds=[].slice.call(document.getElementById('xdots').children),m=3,tm=0,auto=true,seen=false;
- function show(){var ns=[],k=O.indexOf(m);bs.forEach(function(b,i){var on=!!(m&(1<<i));b.setAttribute('aria-pressed',on?'true':'false');if(on)ns.push(N[i])});
-  xt.innerHTML=ns.length?ns.join('<i>×</i>'):'事業を選んでください';
-  xd.textContent=k>=0?C[m]:ns.length?'もうひとつ選ぶと、組み合わせの内容が出ます。':'2つ以上選ぶと、組み合わせの内容が出ます。';
-  xi.textContent=k>=0?(k<9?'0':'')+(k+1):'--';ds.forEach(function(d,i){d.classList.toggle('on',i===k)});
-  out.classList.remove('sw');void out.offsetWidth;out.classList.add('sw')}
+ var ls=[].slice.call(sec.querySelectorAll('.rel line')),ns=[].slice.call(sec.querySelectorAll('.rn')),bs=[].slice.call(sec.querySelectorAll('.rl')),cap=sec.querySelector('.rcap'),
+  rt=document.getElementById('rt'),rd=document.getElementById('rd'),n=0,tm=0,auto=true,seen=false;
+ function show(i,an){n=i;var b=bs[i];ls.forEach(function(l,k){l.classList.toggle('on',k===i)});bs.forEach(function(x,k){x.classList.toggle('on',k===i);x.setAttribute('aria-pressed',k===i?'true':'false')});
+  ns.forEach(function(x,k){x.classList.toggle('on',k==b.dataset.a||k==b.dataset.b)});
+  rt.innerHTML=b.dataset.t.replace('×','<i>×</i>');rd.textContent=b.dataset.d;
+  if(an){cap.classList.remove('sw');void cap.offsetWidth;cap.classList.add('sw')}}
  function stop(){if(tm){clearInterval(tm);tm=0}}
- function start(){stop();if(auto&&seen&&!RM)tm=setInterval(function(){m=O[(O.indexOf(m)+1)%O.length];show()},3200)}
- bs.forEach(function(b){b.addEventListener('click',function(){auto=false;stop();m^=+b.dataset.b;show()})});
- ds[0].classList.add('on');
+ function start(){stop();if(auto&&seen&&!RM)tm=setInterval(function(){show((n+1)%bs.length,true)},3000)}
+ bs.forEach(function(b,i){b.addEventListener('click',function(){auto=false;stop();show(i,true)});b.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse'){stop();show(i,true)}});b.addEventListener('pointerleave',function(){start()})});
+ show(0,false);
  if('IntersectionObserver' in window)new IntersectionObserver(function(en){seen=en[0].isIntersecting;if(seen)start();else stop()},{threshold:.25}).observe(sec);
 });
 </script>
