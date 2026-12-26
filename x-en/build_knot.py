@@ -1,4 +1,4 @@
-"""トップの水引（互い違いに組んだ円の連なり）SVGを生成し、index.html の目印の間へ書き込む。"""
+"""トップの水引（互い違いに組んだ円の連なり）SVGを生成し、index.html と draft.html の目印の間へ書き込む。"""
 import math, re, pathlib
 R, S, N, GAP = 170, 220, 5, 11   # 円の半径 / 円の間隔 / 紐の本数 / 紐の間隔
 W, H = 1400, 460
@@ -18,6 +18,7 @@ def over(x):                     # 上側の交点だけ左の円を上に戻す
     return r+"".join(f'<path d="{arc(x,q,a+.02,b-.02)}" stroke="{c}"/>' for q, c in zip(radii, col))
 body = "".join(map(ring, xs))+"".join(map(over, xs[:-1]))
 svg = f'<svg viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMid slice" role="img" aria-label="白と金の水引で組んだ円の連なり"><g fill="none" stroke-width="8">{body}</g></svg>'
-f = pathlib.Path(__file__).with_name("index.html")
-f.write_text(re.sub(r"(<!--knot-->).*?(<!--/knot-->)", lambda m: m[1]+svg+m[2], f.read_text(), flags=re.S))
+for name in ("index.html", "draft.html"):
+    f = pathlib.Path(__file__).with_name(name)
+    f.write_text(re.sub(r"(<!--knot-->).*?(<!--/knot-->)", lambda m: m[1]+svg+m[2], f.read_text(), flags=re.S))
 print(len(svg), "bytes")
